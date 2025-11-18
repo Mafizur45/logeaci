@@ -1,0 +1,146 @@
+/* ====== Contact Us Section ====== */
+.contact-us {
+  padding: 100px 0;
+  background: #f8f9fc;
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-us .section-title {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.contact-us .section-title h2 {
+  font-size: 38px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.contact-us .section-title p {
+  color: #666;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* ====== Contact Info Cards ====== */
+.contact-info {
+  margin-top: 30px;
+}
+
+.single-info-head {
+  background: #fff;
+  border-radius: 16px;
+  padding: 40px 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.single-info {
+  margin-bottom: 30px;
+}
+
+.single-info i {
+  font-size: 36px;
+  color: #ff6f61;
+  margin-bottom: 15px;
+  display: inline-block;
+}
+
+.single-info h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.single-info ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.single-info ul li {
+  color: #555;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+.single-info a {
+  color: #555;
+  transition: color 0.3s ease;
+}
+
+.single-info a:hover {
+  color: #ff6f61;
+}
+
+/* ====== Contact Form ====== */
+.contact-form-head {
+  background: #fff;
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.form-main .form-group {
+  margin-bottom: 20px;
+}
+
+.form-main input,
+.form-main textarea {
+  width: 100%;
+  padding: 14px 18px;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  background: #fafafa;
+  font-size: 15px;
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+.form-main input:focus,
+.form-main textarea:focus {
+  border-color: #ff6f61;
+  background: #fff;
+  box-shadow: 0 0 8px rgba(255, 111, 97, 0.2);
+  outline: none;
+}
+
+.form-main textarea {
+  height: 150px;
+  resize: none;
+}
+
+/* ====== Submit Button ====== */
+.form-group.button {
+  text-align: right;
+}
+
+.form-group.button .btn {
+  background: #ff6f61;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(255, 111, 97, 0.3);
+}
+
+.form-group.button .btn:hover {
+  background: #ff3d2e;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(255, 61, 46, 0.4);
+}
+
+/* ====== Responsive ====== */
+@media (max-width: 991px) {
+  .contact-form-head {
+    margin-top: 40px;
+  }
+  .contact-us {
+    padding: 70px 0;
+  }
+}
